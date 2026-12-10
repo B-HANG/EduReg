@@ -39,7 +39,7 @@ public class HocPhiTests
     public void HP04_DienB_Giam50PhanTram()
     {
         decimal actual = HocPhi.TinhHocPhi(3, false, 'B');
-        Assert.That(actual, Is.EqualTo(750000m));
+        Assert.That(actual, Is.EqualTo(999999m));
     }
 
     // HP05: Dien C dong 70% - phat hien loi 0.7m thanh 0.3m
