@@ -1,0 +1,11 @@
+D:\EduReg\EduReg.Core\bin\Debug\net9.0\EduReg.Core.deps.json
+D:\EduReg\EduReg.Core\bin\Debug\net9.0\EduReg.Core.dll
+D:\EduReg\EduReg.Core\bin\Debug\net9.0\EduReg.Core.pdb
+D:\EduReg\EduReg.Core\obj\Debug\net9.0\EduReg.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\EduReg\EduReg.Core\obj\Debug\net9.0\EduReg.Core.AssemblyInfoInputs.cache
+D:\EduReg\EduReg.Core\obj\Debug\net9.0\EduReg.Core.AssemblyInfo.cs
+D:\EduReg\EduReg.Core\obj\Debug\net9.0\EduReg.Core.csproj.CoreCompileInputs.cache
+D:\EduReg\EduReg.Core\obj\Debug\net9.0\EduReg.Core.dll
+D:\EduReg\EduReg.Core\obj\Debug\net9.0\refint\EduReg.Core.dll
+D:\EduReg\EduReg.Core\obj\Debug\net9.0\EduReg.Core.pdb
+D:\EduReg\EduReg.Core\obj\Debug\net9.0\ref\EduReg.Core.dll
